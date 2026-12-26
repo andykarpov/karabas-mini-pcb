@@ -9565,6 +9565,17 @@
 				)
 			)
 		)
+		(property "HighlightPins" "2"
+			(at 52.07 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e265a9be-a67b-4fe8-92a0-7a3423a7c83f")
 		)
@@ -11355,6 +11366,17 @@
 				)
 			)
 		)
+		(property "HighlightPins" "7"
+			(at 64.77 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ac30d8bb-384c-477d-a1fa-4a55ef070efd")
 		)
@@ -11917,6 +11939,17 @@
 				)
 			)
 		)
+		(property "HighlightPins" "2"
+			(at 171.45 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "af7acc87-1fec-4626-8216-2ab0da000efb")
 		)
@@ -12141,6 +12174,17 @@
 					(size 1.27 1.27)
 				)
 				(justify bottom)
+			)
+		)
+		(property "HighlightPins" "9"
+			(at 149.86 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "10"
@@ -14725,6 +14769,17 @@
 				)
 			)
 		)
+		(property "HighlightPins" "16"
+			(at 135.89 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "7"
 			(uuid "4fb0101c-5698-4c6f-9204-c9d5b90dac8c")
 		)
@@ -15221,6 +15276,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 222.25 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "HighlightPins" "13,14,15"
 			(at 222.25 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -18219,6 +18285,17 @@
 				)
 			)
 		)
+		(property "HighlightPins" "7,21,22"
+			(at 227.33 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "77a6d9c2-4517-4686-b462-0a45031cffa6")
 		)
@@ -19216,6 +19293,17 @@
 				)
 			)
 		)
+		(property "HighlightPins" "1"
+			(at 121.92 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "678861c1-a07c-459a-8e9f-3d3ec5f3390e")
 		)
@@ -19756,6 +19844,17 @@
 		)
 		(property "Description" ""
 			(at 171.45 54.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "HighlightPins" "2"
+			(at 171.45 54.61 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

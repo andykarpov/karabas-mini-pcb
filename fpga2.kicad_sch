@@ -9673,6 +9673,17 @@
 				)
 			)
 		)
+		(property "HighlightPins" "1"
+			(at 265.43 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2bf14993-4b2b-409e-8eea-cedc30489d53")
 		)
@@ -10664,6 +10675,17 @@
 				)
 			)
 		)
+		(property "HighlightPins" "1"
+			(at 262.89 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "57b07cf4-8ae3-4da3-abcb-652207127603")
 		)
@@ -10810,6 +10832,17 @@
 		)
 		(property "Description" ""
 			(at 36.83 143.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "HighlightPins" "1"
+			(at 36.83 143.51 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12039,6 +12072,17 @@
 				)
 			)
 		)
+		(property "HighlightPins" "2"
+			(at 210.82 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "486cb028-4ed7-42d0-8252-856798df21e7")
 		)
@@ -12109,6 +12153,17 @@
 		)
 		(property "Description" ""
 			(at 193.04 123.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "HighlightPins" "1"
+			(at 193.04 123.19 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12268,6 +12323,17 @@
 				)
 			)
 		)
+		(property "HighlightPins" "1"
+			(at 265.43 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "fdefb5f7-0c3d-47d4-a898-bd96c74345d7")
 		)
@@ -12335,6 +12401,17 @@
 		)
 		(property "Description" ""
 			(at 193.04 125.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "HighlightPins" "1"
+			(at 193.04 125.73 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12569,6 +12646,17 @@
 				)
 			)
 		)
+		(property "HighlightPins" "1"
+			(at 265.43 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c8c09b61-43e4-47c8-a3d7-a9fdb09c20c8")
 		)
@@ -12720,6 +12808,17 @@
 				)
 			)
 		)
+		(property "HighlightPins" "1"
+			(at 193.04 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0aec0ad6-52a0-4f2c-a78a-516f9c8b69a3")
 		)
@@ -12787,6 +12886,17 @@
 		)
 		(property "Description" ""
 			(at 265.43 115.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "HighlightPins" "1"
+			(at 265.43 115.57 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13015,6 +13125,17 @@
 		)
 		(property "Description" ""
 			(at 265.43 43.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "HighlightPins" "1"
+			(at 265.43 43.18 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
