@@ -1,3 +1,4 @@
 # KiCad backups and local view settings
 *-backups/
 *.kicad_prl
+fp-info-cache
