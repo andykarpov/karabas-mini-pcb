@@ -1,1 +1,3 @@
-karabas-mini-backups/
+# KiCad backups and local view settings
+*-backups/
+*.kicad_prl
